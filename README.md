@@ -108,7 +108,7 @@ cd ../backend && npm start      # serves the built frontend + API on port 8787
 
 ## Tools and services used
 
-React, Vite, PDF.js, Node.js, Express, ffmpeg, AMD Token Factory, AIHubMix, Tokener, Dify (AMD plugin for the poster), AMD Creative Factory / OneclickAMD. Stock video: Pexels / Pixabay / Mixkit. AI coding assistants: Claude Code (add any others the team uses).
+React, Vite, PDF.js, Node.js, Express, ffmpeg, AMD Token Factory, AIHubMix, Tokener, Dify (AMD plugin for the poster), AMD Creative Factory / OneclickAMD. Stock video: Pexels / Pixabay / Mixkit. AI coding assistants: Claude Code.
 
 ## License
 
